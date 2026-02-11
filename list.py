@@ -15,3 +15,8 @@ for numero in numeros:
         numeros_pares.append(numero)    
         
 print(f'Numeros pares sin comprensión de listas: {numeros_pares}')
+
+
+# Usando comprensión de listas
+numeros_pares_comp = [ numero for numero in numeros if numero % 2 == 0 ]        
+print(f'Numeros pares con comprensión de listas: {numeros_pares_comp}')         
